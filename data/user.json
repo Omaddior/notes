@@ -1,0 +1,59 @@
+{
+  "name": "Omaddiyor Umarov",
+  "profession": "Software Developer",
+  "age": 26,
+  "residence": "South Korea",
+  "adress": "South Korea",
+  "languages": ["Uzbek", "Russian", "Korean", "English"],
+  "skills": [
+    "HTML",
+    "CSS",
+    "JavaScript",
+    "React",
+    "Node.js",
+    "Express.js",
+    "REST API",
+    "MongoDB",
+    "Flutter",
+    "Dart"
+  ],
+  "extra_skills": [
+    "Git",
+    "GitHub",
+    "REST API development",
+    "Frontend development",
+    "Backend development",
+    "Mobile app development"
+  ],
+  "work_place": "IT",
+  "service_des": "Web and mobile application development",
+  "about_me": "I am a software developer interested in building web and mobile applications. I have experience with JavaScript, React, Node.js, Express.js, REST APIs and MongoDB, and I am also learning Flutter and Dart. I am continuously improving my software engineering skills and building practical projects.",
+  "city": "Denau",
+  "title": [
+    "Web Development",
+    "Mobile App Development",
+    "Backend Development"
+  ],
+  "flower_desc": [
+    "Modern web applications",
+    "Cross-platform mobile applications",
+    "REST API and backend services"
+  ],
+  "flower_name": [
+    "Web Development",
+    "Mobile Development",
+    "Backend Development"
+  ],
+  "flower_price": [
+    "Negotiable",
+    "Negotiable",
+    "Negotiable"
+  ],
+  "famous_words": [
+    "Keep learning, keep building.",
+    "Practice makes progress."
+  ],
+  "famous_name": [
+    "Omaddiyor Umarov"
+  ]
+}
