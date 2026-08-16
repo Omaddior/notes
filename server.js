@@ -16,8 +16,13 @@ app.set('views', 'views');
 app.set('view engine', 'ejs');
 
 //4: Routing Codes
+app.post("/create-item", (req, res)=>{
+    console.log(req.body);
+    res.json({test: 'success'});
+})
+
 app.get('/', function (req, res){
-    res.send('<h1> HTML Views built via EJS❤️<h1/>');
+    res.render('notes');
 });
 const server = http.createServer(app);
 let PORT = 3000;
